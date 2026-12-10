@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bordernufill8.github.io/tbh-taskbar-hero-optimizer/sitemap.xml

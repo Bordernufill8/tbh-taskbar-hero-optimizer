@@ -1,0 +1,16 @@
+tbh-taskbar
+tbh-taskbar-windows
+tbh-taskbar-offline
+tbh-taskbar-tool
+tbh
+task-bar-hero
+idle-game
+optimizer
+build-planner
+tbh-taskbar-graphics-settings
+tbh-taskbar-performance-presets
+tbh-taskbar-config-tweaker
+tbh-taskbar-hero-optimizer
+tbh-taskbar-hero-optimizer-windows
+tbh-task-bar-hero-optimizer
+tbh-taskbar-upgrade-path-comparison
